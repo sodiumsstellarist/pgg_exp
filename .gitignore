@@ -1,0 +1,17 @@
+.env*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+runs/
+*.csv
+!data/decisions.csv
+comparison.png
+analysis_summary.png
+summary_table.md
+
+/docs/
+/课程汇报/
+*.pptx
+*逐字稿*.md
+*汇报*.md
